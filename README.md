@@ -18,7 +18,9 @@ This repository contains the complete set of practical assignments completed und
 - Raw socket programming for packet capture and header analysis  
 - Multi-threaded concurrent chat servers  
 - Advanced chat features (private messaging, history, statistics)  
-- GUI-based client application using Tkinter  
+- GUI-based client application using Tkinter
+- Secure Network Application Development Using TCP
+- Application Optimization, Scalability and Reliability
 
 All programs were developed, tested, and documented as part of the ISEA internship/assignment requirements.
 
@@ -37,7 +39,8 @@ ISEA-Phase3-TezpurUniversity/
 ├── Assignment-04-Multi-Client-Chat-Server/
 ├── Assignment-05-GUI-Based-Multi-Client-Chat/
 ├── Assignment-06-Advanced-Multi-Client-Chat-Server/
-│
+├── Assignment-07-Secure-Network-Application-Development-Using-TCP/
+├── Assignment-08-Application-Optimization,-Scalability-and-Reliability/
 ├── README.md
 └── LICENSE
 ```
